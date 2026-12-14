@@ -214,9 +214,13 @@ def get_orbit(p1, p2, v1, v2, m1, m2, h1=0, h2=0):
     i_bin = np.arccos(j_bin[2] / np.linalg.norm(j_bin))
     mu = m1 * m2 / (m1 + m2)
     ##Eccentricity of the binary
+    radicand =  1.0 - np.linalg.norm(j_bin) ** 2.0 / (sfc.GN * (m1 + m2) * a_bin) / (mu**2.0)
+    if -1e-14 < radicand < 0.0:
+        radicand = 0.0
     e_bin = np.sqrt(
-        1.0 - np.linalg.norm(j_bin) ** 2.0 / (sfc.GN * (m1 + m2) * a_bin) / (mu**2.0)
+        radicand
     )
+
 
     return (
         a_bin,
