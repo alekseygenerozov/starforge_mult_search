@@ -40,7 +40,7 @@ class SystemNode:
     Node representing a single component of the system hierarchy.
 
     :param data: Dictionary storing properties (e.g., mass, position, velocity) of this node.
-    :param children: List of child nodes representing substructures (orbits or particles).
+    :param children: List of child nodes representing substructures
     """
 
     def __init__(self, data, children=None):
