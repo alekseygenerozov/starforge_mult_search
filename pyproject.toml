@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starforge_mult_search"
+version = "0.1.0"
+dependencies = [
+    "numpy",
+    "scipy",
+    "numba",
+    "astropy",
+    "h5py",
+    "pytreegrav",
+]
+
+[tool.setuptools.package-dir]
+starforge_mult_search = "."
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["analysis*", "code*"]
