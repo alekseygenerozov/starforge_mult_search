@@ -13,6 +13,7 @@ dependencies = [
     "h5py",
     "pytreegrav",
     "hydra-core",
+    "tqdm"
 ]
 
 [tool.setuptools.package-dir]
