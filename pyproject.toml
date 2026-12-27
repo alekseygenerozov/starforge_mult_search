@@ -12,6 +12,7 @@ dependencies = [
     "astropy",
     "h5py",
     "pytreegrav",
+    "hydra",
 ]
 
 [tool.setuptools.package-dir]
